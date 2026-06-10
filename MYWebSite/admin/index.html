@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لوحة الإدارة | النجم موبايل</title>
+  <link rel="stylesheet" href="../css/admin.css" />
+</head>
+<body>
+  <!-- Login -->
+  <div id="loginView">
+    <form id="loginForm">
+      <h1>دخول الإدارة</h1>
+      <label>اسم المستخدم</label>
+      <input type="text" id="loginUser" required />
+      <label>كلمة المرور</label>
+      <input type="password" id="loginPass" required />
+      <button type="submit">دخول</button>
+    </form>
+  </div>
+
+  <!-- Dashboard -->
+  <div id="dashView" style="display:none">
+    <aside>
+      <nav>
+        <button data-tab="overview">نظرة عامة</button>
+        <button data-tab="orders">الطلبات</button>
+        <button data-tab="phones">الهواتف</button>
+        <button data-tab="accessories">الإكسسوارات</button>
+        <button data-tab="services">الخدمات</button>
+        <button data-tab="about">من نحن</button>
+        <button data-tab="contact">بيانات التواصل</button>
+        <button data-tab="social">سوشيال ميديا</button>
+        <button data-tab="payments">طرق الدفع</button>
+        <button data-tab="customers">الزبائن</button>
+        <button data-tab="settings">الإعدادات</button>
+      </nav>
+    </aside>
+    <main>
+      <h1>لوحة التحكم</h1>
+    </main>
+  </div>
+</body>
+</html>
